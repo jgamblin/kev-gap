@@ -1,0 +1,80 @@
+{
+ "kev_catalog": "2026.12.04",
+ "kev_count": 1814,
+ "cutoff": "2026-12-04",
+ "matched": 1814,
+ "missing": [],
+ "by_added_year": {
+  "2024": {
+   "n": 174,
+   "median_gap": 20.5,
+   "counts": {
+    "before publication": 5,
+    "same day": 33,
+    "1 to 7 days": 36,
+    "8 to 30 days": 17,
+    "31 to 365 days": 43,
+    "over a year": 40
+   },
+   "within_7_incl_same_day": 69
+  },
+  "2025": {
+   "n": 228,
+   "median_gap": 31.0,
+   "counts": {
+    "before publication": 5,
+    "same day": 37,
+    "1 to 7 days": 44,
+    "8 to 30 days": 27,
+    "31 to 365 days": 61,
+    "over a year": 54
+   },
+   "within_7_incl_same_day": 81
+  },
+  "2026": {
+   "n": 330,
+   "median_gap": 10.0,
+   "counts": {
+    "before publication": 7,
+    "same day": 54,
+    "1 to 7 days": 89,
+    "8 to 30 days": 54,
+    "31 to 365 days": 70,
+    "over a year": 56
+   },
+   "within_7_incl_same_day": 143
+  }
+ },
+ "by_published_year": {
+  "2024": {
+   "window_end": "2024-11-04",
+   "n": 79,
+   "counts": {
+    "before publication": 4,
+    "same day": 29,
+    "1 to 7 days": 31,
+    "8 to 30 days": 15
+   }
+  },
+  "2025": {
+   "window_end": "2025-11-04",
+   "n": 104,
+   "counts": {
+    "before publication": 3,
+    "same day": 35,
+    "1 to 7 days": 41,
+    "8 to 30 days": 25
+   }
+  },
+  "2026": {
+   "window_end": "2026-11-04",
+   "n": 172,
+   "counts": {
+    "before publication": 4,
+    "same day": 50,
+    "1 to 7 days": 68,
+    "8 to 30 days": 50
+   }
+  }
+ }
+}
